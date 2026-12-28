@@ -679,6 +679,7 @@
 - Anko 1.7L smart kettle
 - Atomi coffee maker
 - BlitzHome BH-CDW1 dishwasher
+- Bodega 115DR dual zone wine cooler
 - Ciarra CBCS4850 range hood
 - Casdon 16J3S dishwasher
 - Casdon KG1 inline water dispenser
